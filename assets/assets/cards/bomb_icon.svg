@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 976 1600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bombGrad" cx="372" cy="702" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#686868"/>
+      <stop offset="28%"  stop-color="#2E2E2E"/>
+      <stop offset="68%"  stop-color="#121212"/>
+      <stop offset="100%" stop-color="#040404"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft glow rings around bomb -->
+  <circle cx="488" cy="820" r="295" fill="none" stroke="#FF2800" stroke-width="35" opacity="0.08"/>
+  <circle cx="488" cy="820" r="258" fill="none" stroke="#FF4010" stroke-width="18" opacity="0.12"/>
+
+  <!-- Drop shadow beneath bomb -->
+  <ellipse cx="504" cy="1068" rx="198" ry="26" fill="#000" opacity="0.35"/>
+
+  <!-- Main sphere -->
+  <circle cx="488" cy="820" r="235" fill="url(#bombGrad)"/>
+
+  <!-- Gloss highlight -->
+  <ellipse cx="394" cy="716" rx="82" ry="52"
+           fill="white" opacity="0.12" transform="rotate(-32 394 716)"/>
+  <ellipse cx="358" cy="692" rx="32" ry="19"
+           fill="white" opacity="0.22" transform="rotate(-32 358 692)"/>
+
+  <!-- Fuse holder -->
+  <ellipse cx="488" cy="585" rx="24" ry="13" fill="#D4AF37"/>
+  <ellipse cx="488" cy="585" rx="17" ry="8"  fill="#2A1004"/>
+
+  <!-- Fuse -->
+  <path d="M 488,585 Q 519,539 551,499"
+        fill="none" stroke="#1C0802" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 488,585 Q 519,539 551,499"
+        fill="none" stroke="#6B3808" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 490,582 Q 521,537 553,497"
+        fill="none" stroke="#9A5A18" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 486,588 Q 517,541 549,501"
+        fill="none" stroke="#C88030" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+
+  <g stroke="#3C1A06" stroke-width="4" stroke-linecap="round" opacity="0.7">
+    <line x1="498" y1="558" x2="510" y2="566"/>
+    <line x1="513" y1="537" x2="525" y2="545"/>
+    <line x1="529" y1="515" x2="541" y2="523"/>
+  </g>
+
+  <!-- Flame -->
+  <ellipse cx="551" cy="472" rx="50" ry="55" fill="#FF4500" opacity="0.20"/>
+  <path d="M 551,422 C 513,442 507,474 551,499 C 595,474 589,442 551,422 Z" fill="#FF3800"/>
+  <path d="M 551,430 C 521,448 515,476 551,497 C 587,476 581,448 551,430 Z" fill="#FF7800"/>
+  <path d="M 551,440 C 534,455 531,478 551,495 C 571,478 568,455 551,440 Z" fill="#FFD000"/>
+  <path d="M 551,452 C 542,462 540,479 551,493 C 562,479 560,462 551,452 Z" fill="#FFFBE8"/>
+</svg>
